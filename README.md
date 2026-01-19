@@ -1,3 +1,5 @@
+<img width="904" height="686" alt="image" src="https://github.com/user-attachments/assets/451418aa-5aae-44c7-b275-f5917ae6fd5c" />
+
 # 用 PyQt5 做一个「批量目录重命名」工具，并打包成带图标的 EXE
 
 目录整理是一个非常常见但又枯燥的工作：  
